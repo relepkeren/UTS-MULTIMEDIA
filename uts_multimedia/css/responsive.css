@@ -1,0 +1,55 @@
+@media (max-width: 768px) {
+  .navbar {
+    padding: 0 12px;
+  }
+  .media-frame {
+    margin-top: 12px;
+    aspect-ratio: 4 / 3;
+  }
+
+  .nav-badge {
+    display: none;
+  }
+
+  .nav-title {
+    font-size: 0.85rem;
+    max-width: 130px;
+  }
+
+  .nav-select {
+    max-width: 115px;
+    font-size: 0.8rem;
+  }
+
+  .btn-fullscreen {
+    padding: 6px 8px;
+    font-size: 0.76rem;
+  }
+
+  .slide-inner {
+    padding: 20px;
+  }
+
+  h1 {
+    font-size: 1.55rem;
+  }
+
+  h2 {
+    font-size: 1.3rem;
+  }
+
+  .two-col,
+  .three-col,
+  .choice-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .footer-hint {
+    display: none;
+  }
+
+  .btn-nav {
+    padding: 8px 12px;
+    font-size: 0.84rem;
+  }
+}
