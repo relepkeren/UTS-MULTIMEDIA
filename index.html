@@ -1,0 +1,438 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Jernih di Telinga, Ringan di Memori — UTS Multimedia (IF562528)</title>
+  <link rel="stylesheet" href="css/base.css" />
+  <link rel="stylesheet" href="css/components.css" />
+  <link rel="stylesheet" href="css/responsive.css" />
+</head>
+<body>
+  <!-- Navbar Tetap -->
+  <header class="navbar" id="topNavbar">
+    <div class="nav-brand">
+      <span class="nav-badge">UTS Multimedia</span>
+      <span class="nav-title" id="navSlideTitle">1. Misteri Suara di Balik Layar</span>
+    </div>
+
+    <div class="nav-controls">
+      <label for="slideJump" class="sr-only">Loncat ke slide</label>
+      <select id="slideJump" class="nav-select" aria-label="Pilih slide">
+        <option value="1">Slide 1: Misteri Suara di Balik Layar</option>
+        <option value="2">Slide 2: Tebak Suara Ikonik</option>
+        <option value="3">Slide 3: Rahasia Mengecilkan Suara</option>
+        <option value="4">Slide 4: Tiga Kubu Format Suara</option>
+        <option value="5">Slide 5: Format Mentah (100% Utuh)</option>
+        <option value="6">Slide 6: Format Padat Tanpa Hilang</option>
+        <option value="7">Slide 7: Format Super Ringan (~90% Hemat)</option>
+        <option value="8">Slide 8: Satu Sosok, Banyak Wajah Suara</option>
+        <option value="9">Slide 9: Ribuan File dalam Genggaman</option>
+        <option value="10">Slide 10: Dapur Pengolahan Suara</option>
+        <option value="11">Slide 11: Step 1 — Sampling &amp; Kuantisasi (ADC)</option>
+        <option value="12">Slide 12: Step 2 — Perceptual Coding</option>
+        <option value="13">Slide 13: Step 3 — Psychoacoustic Masking</option>
+        <option value="14">Slide 14: Step 4 — Bit Packing &amp; Huffman</option>
+        <option value="15">Slide 15: Tetap Jelas Saat Aksi Memuncak</option>
+        <option value="16">Slide 16: Bukti Angka &amp; Ukuran</option>
+        <option value="17">Slide 17: Tiga Kunci Utama</option>
+        <option value="18">Slide 18: Kuis Interaktif</option>
+        <option value="19">Slide 19: Penutup &amp; Referensi</option>
+      </select>
+
+      <button type="button" class="btn-nav btn-fullscreen" id="fullscreenBtn" aria-pressed="false">
+        Fullscreen
+      </button>
+
+      <span class="nav-counter" id="slideCounter">1 / 19</span>
+    </div>
+
+    <div class="nav-progress-track" aria-hidden="true">
+      <div class="nav-progress-bar" id="navProgressBar"></div>
+    </div>
+  </header>
+
+  <!-- Area Utama 19 Slide -->
+  <main class="deck-container" id="deckContainer">
+    <!-- Slide 1 -->
+    <section class="slide active" data-slide="1" data-title="1. Perkenalan">
+      <div class="slide-inner hero-intro">
+        <p class="eyebrow">Tema: Jernih di Telinga, Ringan di Memori • Proyek UTS Multimedia (IF562528)</p>
+        <h1>Bagaimana Suara Megah Bisa Muat di Ruang Sempit?</h1>
+        <p class="subtitle">
+          Sebuah eksplorasi di balik layar tentang cara suara tetap terdengar tajam dan hidup tanpa membuat penyimpanan ponsel cepat sesak.
+        </p>
+
+        <div class="meta-box">
+          <div class="meta-grid">
+            <span class="meta-key"><strong>Dibuat oleh</strong></span>
+            <span class="meta-colon">:</span>
+            <div class="meta-val">
+              <p>Ahmad Wildaanul Mukhalladun (1412240013)</p>
+              <p>Muhammad Al Victory (1412240059)</p>
+            </div>
+
+            <span class="meta-key"><strong>Kelas</strong></span>
+            <span class="meta-colon">:</span>
+            <div class="meta-val">
+              <p>TIF A 24</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 2 -->
+    <section class="slide" data-slide="2" data-title="2. Tebak Suara Ikonik">
+      <div class="slide-inner">
+        <p class="eyebrow">01 • Pemanasan Audio</p>
+        <h2>Apakah Kalian Pernah Mendengar Suara Ini?</h2>
+        <p class="lead">Coba dengarkan dua potongan suara berikut dan tebak apa yang sedang dibahas.</p>
+
+        <div class="choice-grid">
+          <div class="audio-card">
+            <h3>Pilihan A: Suara "Victory"</h3>
+            <p>Klip audio kemenangan — terdengar megah namun ukuran filenya sangat kecil.</p>
+            <button type="button" class="btn-audio" data-audio="victoryAudio">Putar Klip Victory</button>
+            <audio id="victoryAudio" preload="metadata" src="assets/audio/victory.mp3"></audio>
+          </div>
+
+          <div class="audio-card">
+            <h3>Pilihan B: Suara "Defeat"</h3>
+            <p>Klip audio kekalahan — efek gema dalam hanya puluhan kilobyte.</p>
+            <button type="button" class="btn-audio" data-audio="defeatAudio">Putar Klip Defeat</button>
+            <audio id="defeatAudio" preload="metadata" src="assets/audio/defeat.mp3"></audio>
+          </div>
+        </div>
+
+        <p class="bridge-note">
+          Jawabannya ada di dunia <strong>Kompresi Audio pada Mobile Legends</strong>—bagaimana suara penuh atmosfer bisa dikemas super ringkas.
+        </p>
+      </div>
+    </section>
+
+    <!-- Slide 3 -->
+    <section class="slide" data-slide="3" data-title="3. Rahasia Mengecilkan Suara">
+      <div class="slide-inner">
+        <p class="eyebrow">02 • Konsep Dasar</p>
+        <h2>Apa Sih Kompresi Audio Itu?</h2>
+        <p class="lead">
+          Pemadatan data suara untuk mengecilkan ukuran file audio mentah agar hemat ruang, mempercepat unduhan patch, dan menjaga kejernihan di perangkat mobile.
+        </p>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Pemadatan &amp; Efisiensi Unduhan</h3>
+            <p>Mengecilkan ukuran file audio mentah serta mempercepat download resource saat update patch game.</p>
+          </div>
+          <div class="info-box">
+            <h3>Kejernihan &amp; Performa Mobile</h3>
+            <p>Suara tetap terdengar tajam meski ukurannya menyusut, sekaligus membantu mencegah memori penuh dan lag.</p>
+          </div>
+        </div>
+        <figure class="media-frame">
+          <img src="assets/images/kompresi-konsep.jpg" alt="Ilustrasi konsep kompresi audio" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section class="slide" data-slide="4" data-title="4. Tiga Kubu Format Suara">
+      <div class="slide-inner">
+        <p class="eyebrow">03 • Klasifikasi Audio Digital</p>
+        <h2>Ada Berapa Jenis Kompresi Audio?</h2>
+        <p class="lead">Terdapat <strong>3 jenis utama</strong> pengolahan dan kompresi audio yang akan kita bahas satu per satu:</p>
+        <div class="three-col">
+          <div class="info-box">
+            <span class="step-tag">Jenis 01</span>
+            <h3>Uncompressed</h3>
+            <p>Audio mentah tanpa pemadatan data (contoh: WAV, AIFF).</p>
+          </div>
+          <div class="info-box">
+            <span class="step-tag">Jenis 02</span>
+            <h3>Lossless</h3>
+            <p>Padat tanpa kehilangan detail suara (contoh: FLAC, ALAC).</p>
+          </div>
+          <div class="info-box">
+            <span class="step-tag">Jenis 03</span>
+            <h3>Lossy</h3>
+            <p>Ukuran super kecil untuk game mobile (contoh: OGG Vorbis, MP3, AAC).</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section class="slide" data-slide="5" data-title="5. Format Mentah (100% Utuh)">
+      <div class="slide-inner">
+        <p class="eyebrow">04 • Pembahasan Jenis 1 • 100% Data Utuh (~10 MB / menit)</p>
+        <h2>Uncompressed Audio (WAV / AIFF)</h2>
+        <p class="lead">
+          Menyimpan seluruh sampel gelombang suara secara penuh tanpa pemadatan data.
+        </p>
+        <ul class="detail-list">
+          <li><strong>Kualitas Studio Murni:</strong> Tidak ada satu pun frekuensi suara yang dipotong.</li>
+          <li><strong>Kapasitas Sangat Besar:</strong> Memakan ruang penyimpanan ponsel secara drastis (~10 MB per menit).</li>
+          <li><strong>Penggunaan Terbatas:</strong> Umumnya dipakai saat proses rekaman dubbing dan editing di studio.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 6 -->
+    <section class="slide" data-slide="6" data-title="6. Format Padat Tanpa Hilang">
+      <div class="slide-inner">
+        <p class="eyebrow">05 • Pembahasan Jenis 2 • Penyusutan ~40–50% (~5 MB / menit)</p>
+        <h2>Lossless Compression (FLAC / ALAC)</h2>
+        <p class="lead">
+          Analogi seperti file ZIP: memadatkan struktur biner tanpa membuang data audio asli.
+        </p>
+        <ul class="detail-list">
+          <li><strong>Kualitas Identik Asli:</strong> Detail suara tetap 100% presisi saat diputar kembali.</li>
+          <li><strong>Hemat Setengah Ruang:</strong> Ukuran menyusut sekitar 40% hingga 50% dari WAV (~5 MB per menit).</li>
+          <li><strong>Kurang Ideal untuk Mobile:</strong> Masih tergolong berat untuk ribuan aset suara di game HP.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 7 -->
+    <section class="slide" data-slide="7" data-title="7. Format Super Ringan (~90% Hemat)">
+      <div class="slide-inner">
+        <p class="eyebrow">06 • Pembahasan Jenis 3 • Penyusutan Hingga ~90% (&lt; 1 MB / menit)</p>
+        <h2>Lossy Compression (OGG Vorbis / MP3 / AAC)</h2>
+        <p class="lead">
+          Menghapus komponen atau frekuensi di luar batas pendengaran telinga agar ukuran file sangat ringan.
+        </p>
+        <ul class="detail-list">
+          <li><strong>Ukuran Sangat Ringan:</strong> Efektif memangkas ukuran file hingga ~90% (&lt; 1 MB per menit).</li>
+          <li><strong>Tetap Jernih di Speaker HP:</strong> Perbedaan kualitas nyaris tak terasa saat bermain.</li>
+          <li><strong>Standar Industri Game:</strong> Menjadi pilihan utama pengembang game mobile.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 8 -->
+    <section class="slide" data-slide="8" data-title="8. Satu Sosok, Banyak Wajah Suara">
+      <div class="slide-inner">
+        <p class="eyebrow">07 • Studi Kasus Sampel Hero • Aktif: <span id="activeHeroLabel">Zilong</span></p>
+        <h2>Satu Hero, Banyak Skin, Beda Efek Suara</h2>
+        <p class="lead">
+          Pada Mobile Legends, satu hero memiliki beberapa tingkatan skin (Default/Basic, Epic/Special, Legend/Collector) dengan variasi dialog dan efek suara.
+        </p>
+
+        <div class="choice-grid">
+          <div class="audio-card">
+            <h3>Skin Default (Basic)</h3>
+            <p>Dialog dasar dengan efek skill standar.</p>
+            <button type="button" class="btn-audio" data-audio="heroDefaultAudio">Putar Suara Skin Default</button>
+            <audio id="heroDefaultAudio" preload="metadata"></audio>
+          </div>
+
+          <div class="audio-card">
+            <h3>Skin Epic / Special / Legend</h3>
+            <p>Tambahan efek sintesis suara, voice line baru, atau nuansa audio khusus.</p>
+            <button type="button" class="btn-audio" data-audio="heroSkinAudio">Putar Suara Skin Variasi</button>
+            <audio id="heroSkinAudio" preload="metadata"></audio>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 9 -->
+    <section class="slide" data-slide="9" data-title="9. Ribuan File dalam Genggaman">
+      <div class="slide-inner">
+        <p class="eyebrow">08 • Skala Aset Mobile Legends • 15.000+ File</p>
+        <h2>Mengapa Moonton Wajib Mengompresi Audio?</h2>
+        <p class="lead">
+          Gabungan dialog 125+ hero, variasi skin, efek skill, dan dubbing multi-bahasa mencakup 15.000+ file audio.
+        </p>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Jika Memakai File Mentah (WAV)</h3>
+            <p>Ukuran aplikasi dan paket data bisa membengkak puluhan GB, menyulitkan penyimpanan dan unduhan pemain.</p>
+          </div>
+          <div class="info-box">
+            <h3>Jika Dikompresi</h3>
+            <p>Ribuan aset suara tetap dapat dimuat secara efisien dengan ukuran paket yang jauh lebih ramah memori.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 10 -->
+    <section class="slide" data-slide="10" data-title="10. Dapur Pengolahan Suara">
+      <div class="slide-inner">
+        <p class="eyebrow">09 • Alur Utama Kompresi</p>
+        <h2>Bagaimana Kompresi Audio Bekerja Hingga Selesai?</h2>
+        <p class="lead">
+          Proses kompresi audio melewati 4 tahapan utama dari sinyal analog hingga pengemasan bit:
+        </p>
+        <div class="flow-strip">
+          <span class="flow-pill">Step 1: Sampling &amp; Kuantisasi (ADC)</span>
+          <span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill">Step 2: Perceptual Coding</span>
+          <span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill">Step 3: Psychoacoustic Masking</span>
+          <span class="flow-arrow">&rarr;</span>
+          <span class="flow-pill">Step 4: Bit Packing &amp; Huffman Encoding</span>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 11 -->
+    <section class="slide" data-slide="11" data-title="11. Step 1 — Sampling & Kuantisasi (ADC)">
+      <div class="slide-inner">
+        <p class="eyebrow">10 • Step 1 dari 4</p>
+        <h2>Step 1. Sampling &amp; Kuantisasi (ADC)</h2>
+        <p class="lead">
+          Gelombang suara analog dicuplik secara berkala (sampling) dan amplitudonya dikuantisasi menjadi nilai digital oleh Analog-to-Digital Converter (ADC).
+        </p>
+        <figure class="media-frame">
+          <img src="assets/images/step-sampling.jpg" alt="Diagram sampling dan kuantisasi sinyal audio" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Slide 12 -->
+    <section class="slide" data-slide="12" data-title="12. Step 2 — Perceptual Coding">
+      <div class="slide-inner">
+        <p class="eyebrow">11 • Step 2 dari 4</p>
+        <h2>Step 2. Perceptual Coding (Batas Telinga)</h2>
+        <p class="lead">
+          Menganalisis spektrum suara berdasarkan batas pendengaran telinga manusia sehingga bagian yang kurang sensitif dapat ditekan.
+        </p>
+        <p class="body-note">
+          Komponen suara yang paling berpengaruh terhadap kejelasan dialog dan karakter efek tetap dipertahankan.
+        </p>
+      </div>
+    </section>
+
+    <!-- Slide 13 -->
+    <section class="slide" data-slide="13" data-title="13. Step 3 — Psychoacoustic Masking">
+      <div class="slide-inner">
+        <p class="eyebrow">12 • Step 3 dari 4</p>
+        <h2>Step 3. Psychoacoustic Masking</h2>
+        <p class="lead">
+          Suara yang lebih keras dapat "menutupi" suara yang lebih pelan di sekitar frekuensinya sehingga tidak terdengar oleh telinga.
+        </p>
+        <p class="body-note">
+          Bagian suara yang tertutupi ini dapat dialokasikan bit lebih sedikit tanpa mengurangi kesan suara secara drastis.
+        </p>
+      </div>
+    </section>
+
+    <!-- Slide 14 -->
+    <section class="slide" data-slide="14" data-title="14. Step 4 — Bit Packing & Huffman">
+      <div class="slide-inner">
+        <p class="eyebrow">13 • Step 4 dari 4</p>
+        <h2>Step 4. Bit Packing &amp; Huffman Encoding</h2>
+        <p class="lead">
+          Data hasil pemrosesan dikodekan secara efisien (seperti Huffman encoding) lalu disusun padat ke dalam aliran bit format file audio target.
+        </p>
+        <figure class="media-frame">
+          <img src="assets/images/step-encoding.jpg" alt="Ilustrasi proses encoding dan bit packing audio" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Slide 15 -->
+    <section class="slide" data-slide="15" data-title="15. Tetap Jelas Saat Aksi Memuncak">
+      <div class="slide-inner">
+        <p class="eyebrow">Kejernihan &amp; Pengalaman Main</p>
+        <h2>Mengapa Audio Terkompresi Tetap Terasa Jelas?</h2>
+        <p class="lead">
+          Pengaturan bitrate dan prioritas suara menjaga dialog serta isyarat penting tetap mudah dikenali saat bermain.
+        </p>
+        <div class="two-col">
+          <div class="info-box">
+            <h3>Kejelasan Isyarat &amp; Dialog</h3>
+            <p>Suara penting tetap menonjol sehingga pemain mudah menangkap informasi dalam permainan.</p>
+          </div>
+          <div class="info-box">
+            <h3>Suasana &amp; Emosi</h3>
+            <p>Karakter suara kemenangan, kekalahan, maupun skin khusus tetap terasa hidup di speaker atau headset.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 16 -->
+    <section class="slide" data-slide="16" data-title="16. Bukti Angka & Ukuran">
+      <div class="slide-inner">
+        <p class="eyebrow">14 • Pembuktian Data</p>
+        <h2>Grafik Perbandingan Ukuran Aset Suara</h2>
+        <p class="lead">
+          Perbandingan ukuran penyimpanan antara audio uncompressed (~10 MB/menit) dengan audio terkompresi (&lt; 1 MB/menit).
+        </p>
+        <figure class="media-frame chart-frame">
+          <img src="assets/images/grafik-pembuktian.jpg" alt="Grafik perbandingan ukuran file audio uncompressed vs compressed" />
+        </figure>
+      </div>
+    </section>
+
+    <!-- Slide 17 -->
+    <section class="slide" data-slide="17" data-title="17. Tiga Kunci Utama">
+      <div class="slide-inner">
+        <p class="eyebrow">15 • Kesimpulan Utama</p>
+        <h2>Tiga Kunci Pengolahan Audio Mobile Legends</h2>
+        <ul class="detail-list">
+          <li><strong>Efisiensi Kapasitas:</strong> Kompresi menekan ukuran ribuan aset suara agar ramah memori dan cepat diunduh.</li>
+          <li><strong>Pemilihan Format Tepat:</strong> Uncompressed/lossless untuk ketepatan penuh, dan lossy untuk efisiensi ukuran game.</li>
+          <li><strong>Keseimbangan Kualitas:</strong> Tahapan ADC, perceptual/psychoacoustic coding, dan bit packing menjaga suara tetap jelas.</li>
+        </ul>
+      </div>
+    </section>
+
+    <!-- Slide 18 -->
+    <section class="slide" data-slide="18" data-title="18. Kuis Interaktif">
+      <div class="slide-inner">
+        <p class="eyebrow">17 • Kuis Interaktif</p>
+        <h2>Cek Pemahaman Kompresi Audio Game</h2>
+        <p class="lead" id="quizQuestion">
+          Jenis kompresi manakah yang paling sesuai untuk menekan ukuran ribuan aset audio game mobile dengan menyusutkan ukuran hingga sekitar 90%?
+        </p>
+
+        <div class="quiz-options" id="quizOptions">
+          <button type="button" class="quiz-btn" data-answer="wrong">A. Uncompressed (WAV / AIFF ~10 MB/menit)</button>
+          <button type="button" class="quiz-btn" data-answer="correct">B. Lossy Compression (OGG Vorbis / MP3 / AAC)</button>
+          <button type="button" class="quiz-btn" data-answer="wrong">C. Penyimpanan mentah tanpa pemotongan frekuensi</button>
+        </div>
+
+        <p class="quiz-feedback" id="quizFeedback" role="status" aria-live="polite"></p>
+      </div>
+    </section>
+
+    <!-- Slide 19 -->
+    <section class="slide" data-slide="19" data-title="19. Penutup &amp; Referensi">
+      <div class="slide-inner">
+        <p class="eyebrow">16 • Penutup &amp; Referensi</p>
+        <h2>Sesi Tanya Jawab &amp; Referensi</h2>
+        <p class="lead">
+          Proyek UTS Multimedia (IF562528) — Universitas PGRI Ronggolawe Tuban. Terima kasih atas perhatiannya.
+        </p>
+
+        <div class="ref-box">
+          <h3>Sumber Pustaka &amp; Atribusi</h3>
+          <ul>
+            <li>Watkinson, J. — <em>An Introduction to Digital Audio</em>.</li>
+            <li>Pohlmann, K. C. — <em>Principles of Digital Audio</em>.</li>
+            <li>Xiph.Org Foundation — <em>Ogg Vorbis Audio Compression Documentation</em>.</li>
+            <li>MDN Web Docs — <em>HTMLMediaElement &amp; Fullscreen API</em>.</li>
+            <li><strong>Atribusi Aset:</strong> Nama, karakter, dan klip audio <em>Mobile Legends: Bang Bang</em> adalah milik Moonton dan digunakan untuk keperluan edukasi.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- Navigasi Bawah -->
+  <footer class="slide-footer">
+    <button type="button" class="btn-nav" id="prevSlideBtn">&larr; Sebelumnya</button>
+    <span class="footer-hint">Gunakan tombol atau panah keyboard (&larr; / &rarr;)</span>
+    <button type="button" class="btn-nav" id="nextSlideBtn">Berikutnya &rarr;</button>
+  </footer>
+
+  <script src="js/navbar.js"></script>
+  <script src="js/slides.js"></script>
+  <script src="js/audio.js"></script>
+  <script src="js/fullscreen.js"></script>
+</body>
+</html>
